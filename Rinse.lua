@@ -147,6 +147,7 @@ PriorityDebuffs[L["Poison Charge"]] = true -- to prio it over curses for druids
 PriorityDebuffs[L["Arcane Focus"]] = true -- tank prio for medivh
 PriorityDebuffs[L["Freezing Chill"]] = true -- tank prio for medivh
 PriorityDebuffs[L["Dominate Mind"]] = true
+PriorityDebuffs[L["Curse of Tongues"]] = true
 
 -- Spells that player doesnt want to see (these will NOT block any other debuffs from showing)
 -- Can be name of the debuff or a type
